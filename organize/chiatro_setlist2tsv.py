@@ -48,6 +48,29 @@ EXCEPTION_PATTERNS = [
     "恋ノート////"
 ]
 
+# アーティスト名中に「/」を含む例外パターン
+# スラッシュ前後の空白と英字の大文字・小文字は区別しない
+ARTIST_SLASH_EXCEPTIONS = [
+    "papiyon/蝶々P",
+    "ジミーサムP / OneRoom",
+    "キタニタツヤ/こんにちは谷田さん",
+    "shito/HoneyWorks",
+    "TOUYU/灯油",
+    "Δ /小ノ寺 空",
+    "湊 貴大(流星P) / トゥライ",
+    "ナナホシ管弦楽団 / 岩見 陸",
+    "EasyPop/BETTI",
+    "ckwa / ちくわ"
+]
+
+ARTIST_SLASH_PATTERNS = [
+    re.compile(
+        r"\s*/\s*".join(re.escape(part.strip()) for part in name.split("/")),
+        re.IGNORECASE,
+    )
+    for name in ARTIST_SLASH_EXCEPTIONS
+]
+
 SPLIT_ARTIST_EXCEPTIONS = {
     "ユリイ・カノン",
     "ユリィ・カノン",
@@ -307,6 +330,13 @@ def find_split_index(line):
                 if ch == "/":
                     ignore_indices.add(pos + i)
             start = pos + 1
+
+    # アーティスト名内の "/" もタイトル・アーティストの区切りから除外
+    for pattern in ARTIST_SLASH_PATTERNS:
+        for match in pattern.finditer(line):
+            ignore_indices.update(
+                i for i in range(match.start(), match.end()) if line[i] == "/"
+            )
 
     # ===== 後ろから探索 =====
     for i in range(len(line) - 1, -1, -1):

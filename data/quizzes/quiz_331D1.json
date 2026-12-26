@@ -1,0 +1,663 @@
+{
+  "quiz_no": 331,
+  "group": "D1",
+  "date": "2026-12-26",
+  "songs": [
+    {
+      "order": 1,
+      "contentId": "sm31791630",
+      "answers": [
+        {
+          "user": "どらやき",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "contentId": "sm46698854",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "contentId": "sm38556764",
+      "answers": [
+        {
+          "user": "どらやき",
+          "result": "NG"
+        },
+        {
+          "user": "あさぼらけ",
+          "result": "NG"
+        },
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "contentId": "sm41945767",
+      "answers": [
+        {
+          "user": "N氏",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "contentId": "sm5992615",
+      "answers": [
+        {
+          "user": "どらやき",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "contentId": "sm36423088",
+      "answers": [
+        {
+          "user": "あご星人",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "contentId": "sm12114782",
+      "answers": [
+        {
+          "user": "あさぼらけ",
+          "result": "NG"
+        },
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "contentId": "sm19905283",
+      "answers": [
+        {
+          "user": "どらやき",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "contentId": "sm19466301",
+      "answers": [
+        {
+          "user": "N氏",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "contentId": "sm5995344",
+      "answers": [
+        {
+          "user": "どらやき",
+          "result": "NG"
+        },
+        {
+          "user": "あご星人",
+          "result": "NG"
+        },
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "contentId": "sm44669384",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "contentId": "sm43410780",
+      "answers": [
+        {
+          "user": "あさぼらけ",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "contentId": "sm6206647",
+      "answers": [
+        {
+          "user": "つばさ",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "contentId": "sm1340413",
+      "answers": [
+        {
+          "user": "つばさ",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "contentId": "sm37073901",
+      "answers": [
+        {
+          "user": "N氏",
+          "result": "NG"
+        },
+        {
+          "user": "どらやき",
+          "result": "NG"
+        },
+        {
+          "user": "あご星人",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "contentId": "sm36869337",
+      "answers": [
+        {
+          "user": "あさぼらけ",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "contentId": "sm39472054",
+      "answers": [
+        {
+          "user": "防虫剤",
+          "result": "NG"
+        },
+        {
+          "user": "つばさ",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "contentId": "sm31138440",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "contentId": "so20614676",
+      "answers": [
+        {
+          "user": "つばさ",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "contentId": "sm22928407",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "contentId": "sm1588476",
+      "answers": [
+        {
+          "user": "どぼーん",
+          "result": "NG"
+        },
+        {
+          "user": "どらやき",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "contentId": "sm33009959",
+      "answers": [
+        {
+          "user": "あご星人",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "contentId": "sm27790524",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "contentId": "sm24582707",
+      "answers": [
+        {
+          "user": "どらやき",
+          "result": "WIN1"
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "contentId": "sm36053074",
+      "answers": [
+        {
+          "user": "N氏",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "contentId": "sm46523027",
+      "answers": [
+        {
+          "user": "つばさ",
+          "result": "WIN2"
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "contentId": "sm39300654",
+      "answers": [
+        {
+          "user": "花浅葱",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "contentId": "sm22879165",
+      "answers": [
+        {
+          "user": "花浅葱",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "contentId": "sm18406343",
+      "answers": [
+        {
+          "user": "N氏",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "contentId": "sm11448603",
+      "answers": [
+        {
+          "user": "N氏",
+          "result": "WIN3"
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "contentId": "sm43365493",
+      "answers": [
+        {
+          "user": "あさぼらけ",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "contentId": "sm26573347",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "contentId": "so44640794",
+      "answers": [
+        {
+          "user": "あさぼらけ",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "contentId": "sm26213666",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 35,
+      "contentId": "sm36910633",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "contentId": "sm9797269",
+      "answers": [
+        {
+          "user": "花浅葱",
+          "result": "NG"
+        },
+        {
+          "user": "あご星人",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 37,
+      "contentId": "sm31314079",
+      "answers": [
+        {
+          "user": "あさぼらけ",
+          "result": "WIN4"
+        }
+      ]
+    },
+    {
+      "order": 38,
+      "contentId": "sm42573221",
+      "answers": [
+        {
+          "user": "花浅葱",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 39,
+      "contentId": "sm11809611",
+      "answers": [
+        {
+          "user": "あご星人",
+          "result": "WIN5"
+        }
+      ]
+    },
+    {
+      "order": 40,
+      "contentId": "sm12774972",
+      "answers": [
+        {
+          "user": "花浅葱",
+          "result": "NG"
+        },
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 41,
+      "contentId": "sm35199260",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 42,
+      "contentId": "sm44813793",
+      "answers": [
+        {
+          "user": "どぼーん",
+          "result": "NG"
+        },
+        {
+          "user": "防虫剤",
+          "result": "NG"
+        },
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 43,
+      "contentId": "sm40676162",
+      "answers": [
+        {
+          "user": "花浅葱",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 44,
+      "contentId": "sm18060733",
+      "answers": [
+        {
+          "user": "花浅葱",
+          "result": "NG"
+        },
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 45,
+      "contentId": "sm35799274",
+      "answers": [
+        {
+          "user": "防虫剤",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 46,
+      "contentId": "sm24237168",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 47,
+      "contentId": "sm42576824",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 48,
+      "contentId": "sm35680547",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 49,
+      "contentId": "sm45328661",
+      "answers": [
+        {
+          "user": "花浅葱",
+          "result": "WIN6"
+        }
+      ]
+    },
+    {
+      "order": 50,
+      "contentId": "sm32798041",
+      "answers": [
+        {
+          "user": "どぼーん",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 51,
+      "contentId": "sm32479585",
+      "answers": [
+        {
+          "user": "防虫剤",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 52,
+      "contentId": "sm39666771",
+      "answers": [
+        {
+          "user": "防虫剤",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 53,
+      "contentId": "sm40850481",
+      "answers": [
+        {
+          "user": "どぼーん",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 54,
+      "contentId": "sm28797238",
+      "answers": [
+        {
+          "user": "防虫剤",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 55,
+      "contentId": "sm43705618",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 56,
+      "contentId": "sm43339305",
+      "answers": [
+        {
+          "user": "どぼーん",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 57,
+      "contentId": "sm29081909",
+      "answers": [
+        {
+          "user": "防虫剤",
+          "result": "WIN7"
+        }
+      ]
+    },
+    {
+      "order": 58,
+      "contentId": "sm16702635",
+      "answers": [
+        {
+          "user": "どぼーん",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 59,
+      "contentId": "sm8430328",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 60,
+      "contentId": "sm34470195",
+      "answers": [
+        {
+          "user": "どぼーん",
+          "result": "WIN8"
+        }
+      ]
+    }
+  ]
+}

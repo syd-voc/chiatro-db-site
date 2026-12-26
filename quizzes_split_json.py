@@ -1,6 +1,7 @@
 import json
 import csv
 import unicodedata
+from html import unescape
 from pathlib import Path
 from collections import defaultdict
 
@@ -9,6 +10,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 INPUT_TSV = BASE_DIR / "organize" / "chiatro_setlist_new.tsv"
 SONGS_DIR = BASE_DIR / "data" / "songs"
+ANOTHER_SONGS_DIR = BASE_DIR / "data" / "another_songs"
 QUIZZES_DIR = BASE_DIR / "data" / "quizzes"
 UNMATCHED_LOG = BASE_DIR / "data" / "unmatched_quizzes.tsv"
 
@@ -20,39 +22,53 @@ QUIZZES_DIR.mkdir(parents=True, exist_ok=True)
 def normalize(text: str) -> str:
     if not text:
         return ""
-    return unicodedata.normalize("NFKC", text).lower().strip()
+    # HTMLエンティティ（&amp; など）を元の文字に戻してから比較する
+    return unicodedata.normalize("NFKC", unescape(text)).lower().strip()
 
 # ===== 楽曲インデックス構築 =====
 # (song_normalized, artist_normalized) -> contentId
 song_artist_index = {}
 
-for path in SONGS_DIR.glob("*.json"):
-    with open(path, encoding="utf-8") as f:
-        data = json.load(f)
+# 通常曲を先に登録し、別バージョンは通常曲にない組み合わせのみ補完する
+for songs_dir, use_original in (
+    (SONGS_DIR, False),
+    (ANOTHER_SONGS_DIR, True),
+):
+    for path in songs_dir.glob("*.json"):
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
 
-    content_id = data.get("contentId")
-
-    song_names = set()
-    song_names.add(data.get("song", ""))
-    song_names.add(data.get("title", ""))
-    for s in data.get("sub_song", []):
-        song_names.add(s)
-
-    artist_names = set()
-    for a in data.get("artist", []):
-        artist_names.add(a)
-    for a in data.get("sub_artist", []):
-        artist_names.add(a)
-
-    for song in song_names:
-        ns = normalize(song)
-        if not ns:
+        # another_songs は自身の contentId ではなく元曲の original を使用
+        content_id = data.get("original" if use_original else "contentId")
+        if not content_id:
             continue
-        for artist in artist_names:
-            na = normalize(artist)
-            if not na:
+
+        song_names = set()
+        song_names.add(data.get("song", ""))
+        song_names.add(data.get("title", ""))
+        for s in data.get("sub_song", []):
+            song_names.add(s)
+
+        artist_names = set()
+        for a in data.get("artist", []):
+            artist_names.add(a)
+        for a in data.get("sub_artist", []):
+            artist_names.add(a)
+
+        for song in song_names:
+            ns = normalize(song)
+            if not ns:
                 continue
-            song_artist_index[(ns, na)] = content_id
+            for artist in artist_names:
+                na = normalize(artist)
+                if not na:
+                    continue
+
+                key = (ns, na)
+                if use_original:
+                    song_artist_index.setdefault(key, content_id)
+                else:
+                    song_artist_index[key] = content_id
 
 # ===== クイズデータ処理 =====
 quizzes = {}

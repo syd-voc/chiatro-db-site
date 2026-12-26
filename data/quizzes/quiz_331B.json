@@ -1,0 +1,977 @@
+{
+  "quiz_no": 331,
+  "group": "B",
+  "date": "2026-12-25",
+  "songs": [
+    {
+      "order": 1,
+      "contentId": "sm45972164",
+      "answers": [
+        {
+          "user": "よかずき",
+          "result": "NG"
+        },
+        {
+          "user": "くちば",
+          "result": "NG"
+        },
+        {
+          "user": "がんこー",
+          "result": "NG"
+        },
+        {
+          "user": "時雨",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "contentId": "sm13119619",
+      "answers": [
+        {
+          "user": "最強の私",
+          "result": "NG"
+        },
+        {
+          "user": "世界のYAMADA",
+          "result": "NG"
+        },
+        {
+          "user": "とつは",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "contentId": "sm35029130",
+      "answers": [
+        {
+          "user": "とつは",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "contentId": "sm35878313",
+      "answers": [
+        {
+          "user": "時雨",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "contentId": "sm32411787",
+      "answers": [
+        {
+          "user": "時雨",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "contentId": "sm1929520",
+      "answers": [
+        {
+          "user": "Lyz",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "contentId": "sm30225611",
+      "answers": [
+        {
+          "user": "とつは",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "contentId": "sm30978153",
+      "answers": [
+        {
+          "user": "かなくり",
+          "result": "NG"
+        },
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "contentId": "sm31241401",
+      "answers": [
+        {
+          "user": "レイ",
+          "result": "NG"
+        },
+        {
+          "user": "Takuan",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "contentId": "sm44672125",
+      "answers": [
+        {
+          "user": "とつは",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "contentId": "nm7221150",
+      "answers": [
+        {
+          "user": "Lyz",
+          "result": "NG"
+        },
+        {
+          "user": "かなくり",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "contentId": "sm44200731",
+      "answers": [
+        {
+          "user": "最強の私",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "contentId": "sm13501015",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "contentId": "sm29315733",
+      "answers": [
+        {
+          "user": "とつは",
+          "result": "WIN1"
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "contentId": "sm19307778",
+      "answers": [
+        {
+          "user": "Takuan",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "contentId": "sm34489329",
+      "answers": [
+        {
+          "user": "Takuan",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "contentId": "sm12065676",
+      "answers": [
+        {
+          "user": "時雨",
+          "result": "NG"
+        },
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "contentId": "sm40065212",
+      "answers": [
+        {
+          "user": "レイ",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "contentId": "sm41709620",
+      "answers": [
+        {
+          "user": "最強の私",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "contentId": "sm43426710",
+      "answers": [
+        {
+          "user": "Lyz",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "contentId": "sm16547768",
+      "answers": [
+        {
+          "user": "Takuan",
+          "result": "NG"
+        },
+        {
+          "user": "レイ",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "contentId": "sm41184721",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "contentId": "sm30990537",
+      "answers": [
+        {
+          "user": "Takuan",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "contentId": "sm39083403",
+      "answers": [
+        {
+          "user": "Takuan",
+          "result": "WIN2"
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "contentId": "sm24606671",
+      "answers": [
+        {
+          "user": "くちば",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "contentId": "sm35818693",
+      "answers": [
+        {
+          "user": "最強の私",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "contentId": "sm30990093",
+      "answers": [
+        {
+          "user": "最強の私",
+          "result": "NG"
+        },
+        {
+          "user": "時雨",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "contentId": "sm25223315",
+      "answers": [
+        {
+          "user": "くちば",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "contentId": "sm28974414",
+      "answers": [
+        {
+          "user": "くちば",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "contentId": "sm8587292",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "contentId": "sm39548973",
+      "answers": [
+        {
+          "user": "最強の私",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "contentId": "sm30254138",
+      "answers": [
+        {
+          "user": "世界のYAMADA",
+          "result": "NG"
+        },
+        {
+          "user": "くちば",
+          "result": "NG"
+        },
+        {
+          "user": "かなくり",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "contentId": "sm32727744",
+      "answers": [
+        {
+          "user": "最強の私",
+          "result": "WIN3"
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "contentId": "sm40901829",
+      "answers": [
+        {
+          "user": "よかずき",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 35,
+      "contentId": "sm33546188",
+      "answers": [
+        {
+          "user": "時雨",
+          "result": "WIN4"
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "contentId": "sm6183148",
+      "answers": [
+        {
+          "user": "世界のYAMADA",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 37,
+      "contentId": "sm35546354",
+      "answers": [
+        {
+          "user": "Lyz",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 38,
+      "contentId": "sm30535720",
+      "answers": [
+        {
+          "user": "くちば",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 39,
+      "contentId": "sm45957669",
+      "answers": [
+        {
+          "user": "Lyz",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 40,
+      "contentId": "sm18949394",
+      "answers": [
+        {
+          "user": "きぐな",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 41,
+      "contentId": "sm41078026",
+      "answers": [
+        {
+          "user": "かなくり",
+          "result": "NG"
+        },
+        {
+          "user": "くちば",
+          "result": "NG"
+        },
+        {
+          "user": "よかずき",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 42,
+      "contentId": "sm42287243",
+      "answers": [
+        {
+          "user": "よかずき",
+          "result": "NG"
+        },
+        {
+          "user": "尾白もち",
+          "result": "NG"
+        },
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 43,
+      "contentId": "sm34325496",
+      "answers": [
+        {
+          "user": "Lyz",
+          "result": "WIN5"
+        }
+      ]
+    },
+    {
+      "order": 44,
+      "contentId": "sm14934781",
+      "answers": [
+        {
+          "user": "かなくり",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 45,
+      "contentId": "sm11519178",
+      "answers": [
+        {
+          "user": "よかずき",
+          "result": "NG"
+        },
+        {
+          "user": "きょうぼく",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 46,
+      "contentId": "sm34877912",
+      "answers": [
+        {
+          "user": "がんこー",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 47,
+      "contentId": "sm30130930",
+      "answers": [
+        {
+          "user": "きょうぼく",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 48,
+      "contentId": "sm31743954",
+      "answers": [
+        {
+          "user": "くちば",
+          "result": "WIN6"
+        }
+      ]
+    },
+    {
+      "order": 49,
+      "contentId": "sm28038974",
+      "answers": [
+        {
+          "user": "レイ",
+          "result": "NG"
+        },
+        {
+          "user": "尾白もち",
+          "result": "OK1"
+        }
+      ]
+    },
+    {
+      "order": 50,
+      "contentId": "sm34104954",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 51,
+      "contentId": "sm35552172",
+      "answers": [
+        {
+          "user": "よかずき",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 52,
+      "contentId": "sm35199769",
+      "answers": [
+        {
+          "user": "きぐな",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 53,
+      "contentId": "sm1807929",
+      "answers": [
+        {
+          "user": "きぐな",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 54,
+      "contentId": "sm44633772",
+      "answers": [
+        {
+          "user": "レイ",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 55,
+      "contentId": "sm20315560",
+      "answers": [
+        {
+          "user": "かなくり",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 56,
+      "contentId": "sm33721407",
+      "answers": [
+        {
+          "user": "きょうぼく",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 57,
+      "contentId": "sm36071237",
+      "answers": [
+        {
+          "user": "世界のYAMADA",
+          "result": "NG"
+        },
+        {
+          "user": "きぐな",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 58,
+      "contentId": "sm32025594",
+      "answers": [
+        {
+          "user": "がんこー",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 59,
+      "contentId": "sm37255725",
+      "answers": [
+        {
+          "user": "きょうぼく",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 60,
+      "contentId": "sm33847555",
+      "answers": [
+        {
+          "user": "きぐな",
+          "result": "NG"
+        },
+        {
+          "user": "きょうぼく",
+          "result": "NG"
+        },
+        {
+          "user": "レイ",
+          "result": "NG"
+        },
+        {
+          "user": "がんこー",
+          "result": "NG"
+        },
+        {
+          "user": "かなくり",
+          "result": "WIN7"
+        }
+      ]
+    },
+    {
+      "order": 61,
+      "contentId": "sm2034646",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 62,
+      "contentId": "sm21296909",
+      "answers": [
+        {
+          "user": "きぐな",
+          "result": "WIN8"
+        }
+      ]
+    },
+    {
+      "order": 63,
+      "contentId": "sm22608740",
+      "answers": [
+        {
+          "user": "がんこー",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 64,
+      "contentId": "sm1466832",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 65,
+      "contentId": "sm31919386",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 66,
+      "contentId": "sm16742993",
+      "answers": [
+        {
+          "user": "がんこー",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 67,
+      "contentId": "sm18236574",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 68,
+      "contentId": "sm39417976",
+      "answers": [
+        {
+          "user": "尾白もち",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 69,
+      "contentId": "sm29544351",
+      "answers": [
+        {
+          "user": "がんこー",
+          "result": "WIN9"
+        }
+      ]
+    },
+    {
+      "order": 70,
+      "contentId": "sm9092949",
+      "answers": [
+        {
+          "user": "尾白もち",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 71,
+      "contentId": "sm41947082",
+      "answers": [
+        {
+          "user": "よかずき",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 72,
+      "contentId": "sm40197274",
+      "answers": [
+        {
+          "user": "世界のYAMADA",
+          "result": "OK2"
+        }
+      ]
+    },
+    {
+      "order": 73,
+      "contentId": "so42905623",
+      "answers": [
+        {
+          "user": "きょうぼく",
+          "result": "WIN10"
+        }
+      ]
+    },
+    {
+      "order": 74,
+      "contentId": "sm5672410",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 75,
+      "contentId": "sm46121265",
+      "answers": [
+        {
+          "user": "尾白もち",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 76,
+      "contentId": "sm24555945",
+      "answers": [
+        {
+          "user": "レイ",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 77,
+      "contentId": "sm34214810",
+      "answers": [
+        {
+          "user": "よかずき",
+          "result": "WIN11"
+        }
+      ]
+    },
+    {
+      "order": 78,
+      "contentId": "sm17188960",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 79,
+      "contentId": "sm31977006",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 80,
+      "contentId": "sm26817685",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 81,
+      "contentId": "sm36504858",
+      "answers": [
+        {
+          "user": "尾白もち",
+          "result": "NG"
+        },
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 82,
+      "contentId": "sm39217773",
+      "answers": [
+        {
+          "user": "世界のYAMADA",
+          "result": "OK3"
+        }
+      ]
+    },
+    {
+      "order": 83,
+      "contentId": "sm36838810",
+      "answers": [
+        {
+          "user": "世界のYAMADA",
+          "result": "OK4"
+        }
+      ]
+    },
+    {
+      "order": 84,
+      "contentId": "sm44167259",
+      "answers": [
+        {
+          "user": "",
+          "result": "SKIP"
+        }
+      ]
+    },
+    {
+      "order": 85,
+      "contentId": "sm33009959",
+      "answers": [
+        {
+          "user": "レイ",
+          "result": "WIN12"
+        }
+      ]
+    },
+    {
+      "order": 86,
+      "contentId": "sm20244918",
+      "answers": [
+        {
+          "user": "尾白もち",
+          "result": "WIN13"
+        }
+      ]
+    },
+    {
+      "order": 87,
+      "contentId": "sm20648615",
+      "answers": [
+        {
+          "user": "世界のYAMADA",
+          "result": "WIN14"
+        }
+      ]
+    }
+  ]
+}
